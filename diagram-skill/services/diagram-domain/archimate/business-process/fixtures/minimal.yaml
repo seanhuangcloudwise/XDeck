@@ -1,0 +1,41 @@
+diagram_type: business-process
+title: Order Fulfillment
+strict: true
+nodes:
+  - id: actor_sales
+    type: business_actor
+    label: Sales Team
+    domain: Sales
+  - id: role_ops
+    type: business_role
+    label: Operations Role
+    domain: Sales
+  - id: process_capture
+    type: business_process
+    label: Capture Order
+    domain: Sales
+  - id: event_confirmed
+    type: business_event
+    label: Order Confirmed
+    domain: Sales
+  - id: service_fulfillment
+    type: business_service
+    label: Fulfillment Service
+    domain: Delivery
+edges:
+  - id: e1
+    type: assignment
+    source: actor_sales
+    target: role_ops
+  - id: e2
+    type: assignment
+    source: role_ops
+    target: process_capture
+  - id: e3
+    type: triggering
+    source: process_capture
+    target: event_confirmed
+  - id: e4
+    type: serving
+    source: process_capture
+    target: service_fulfillment

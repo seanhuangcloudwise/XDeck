@@ -1,0 +1,64 @@
+diagram_type: archimate-view
+title: ArchiMate Professional View
+subtitle: Cross-layer architecture relation view
+strict: true
+nodes:
+  - id: actor_sales
+    type: business_actor
+    label: Sales Team
+    domain: Business
+  - id: process_capture
+    type: business_process
+    label: Capture Order
+    domain: Business
+  - id: app_order
+    type: application_component
+    label: Order Management App
+    domain: Application
+  - id: app_data
+    type: application_data_object
+    label: Order Record
+    domain: Application
+  - id: tech_node
+    type: technology_node
+    label: Runtime Node
+    domain: Technology
+  - id: goal_speed
+    type: goal
+    label: Faster Fulfillment
+    domain: Motivation
+edges:
+  - id: e1
+    type: assignment
+    source: actor_sales
+    target: process_capture
+    label: owns
+  - id: e2
+    type: serving
+    source: process_capture
+    target: app_order
+  - id: e3
+    type: aggregation
+    source: app_order
+    target: app_data
+    label: aggregates
+  - id: e4
+    type: composition
+    source: app_order
+    target: app_data
+    label: composes
+  - id: e5
+    type: access
+    source: process_capture
+    target: app_data
+    access_type: rw
+  - id: e6
+    type: flow
+    source: app_order
+    target: tech_node
+    label: payload
+  - id: e7
+    type: influence
+    source: goal_speed
+    target: process_capture
+    influence_sign: +

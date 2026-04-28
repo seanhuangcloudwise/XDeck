@@ -1,0 +1,22 @@
+{
+  "templateId": "light-purple",
+  "source": "slide-labeled-swatches",
+  "description": "Override palette aligned to the labeled swatches in 颜色0326.pptx.",
+  "semanticRoles": {
+    "textLight": "SCHEME:bg1",
+    "textDark": "1E293B",
+    "backgroundLight": "SCHEME:bg1",
+    "backgroundDark": "SCHEME:tx1",
+    "shape1": "6246E8",
+    "shape2": "AC9DF3",
+    "shape3": "F2F0FD",
+    "shape4": "C5CBFD",
+    "shape5": "6F93FE",
+    "shape6": "195AFF"
+  },
+  "notes": [
+    "This file is an override layer. It does not replace manifest theme extraction.",
+    "SCHEME:* values must be resolved via template manifest color map at render time.",
+    "Only reserved semantic colors may bypass theme inheritance, per workflow governance."
+  ]
+}

@@ -1,0 +1,518 @@
+version: 1
+workflow_id: ppt_replica
+name: PPT Replica Workflow
+status: draft
+owner: app-core
+
+purpose:
+  summary: >-
+    Convert a user-provided image that is reproducible with native PowerPoint primitives
+    into an editable PPTX, using only built-in PPT shapes, connectors, text, and lines.
+  goals:
+    - Achieve 1:1 exact replication for all source content representable by native PowerPoint primitives.
+    - Use PPT native object models as the canonical recognition and generation target.
+    - Keep the workflow pipeline-oriented and stage-traceable.
+    - Run inside Copilot, using Copilot built-in LLM capability for image understanding.
+  non_goals:
+    - Pixel-perfect reproduction of effects unsupported by native PowerPoint primitives.
+    - Reproducing arbitrary raster artwork as editable vector content.
+    - Depending on external LLM APIs or the legacy image_replication workflow.
+
+source_of_truth:
+  primary_spec: spec.yaml
+  supporting_references:
+    - shape_reference.md
+    - catalog.py
+  implementation_rule: >-
+    Any future implementation under this directory must follow this spec first.
+    If code behavior conflicts with this spec, the spec wins until intentionally revised.
+
+precision_definition:
+  term: exact_replication
+  meaning: >-
+    Exact replication means object-model equivalence, geometric equivalence,
+    style equivalence, text equivalence, and editability equivalence for every
+    source object that is representable using native PowerPoint primitives.
+  required_equivalence:
+    object_model:
+      - A rectangle must remain a rectangle; a rounded rectangle must remain a rounded rectangle.
+      - A diamond must not be substituted with a rotated rectangle.
+      - Connector type must match the intended semantic: straight, elbow, or curve.
+      - Floating text, shape-contained text, containers, and connectors must remain distinct object classes.
+    geometry:
+      - Object positions and sizes must be expressed exactly in EMU on the target slide canvas.
+      - Relative alignment, spacing, containment, and edge anchoring must be preserved.
+      - Connection entry and exit sides must be preserved where visually inferable.
+      - Z-order must preserve the intended overlap relationships.
+    style:
+      - Fill color, line color, line width, dash style, arrowhead style, and text styling must match.
+      - Supported built-in styling properties must not be approximated if they can be represented exactly.
+    text:
+      - Text content, line breaks, and object ownership must be preserved.
+      - Text must remain editable in PowerPoint.
+    editability:
+      - Reproducible diagram elements must not be flattened into a bitmap.
+      - Each logical object must remain individually editable.
+  fallback_rule: >-
+    If a visible source object cannot be represented exactly with native PowerPoint primitives,
+    the workflow must explicitly report that object as unsupported rather than silently approximating it.
+
+error_budget:
+  geometry:
+    position_tolerance_emu: 12000
+    size_tolerance_emu: 12000
+    connector_endpoint_tolerance_emu: 18000
+  text:
+    content_tolerance: exact_match
+    line_break_tolerance: preserve_intended_breaks
+  style:
+    color_tolerance: exact_hex_match
+    line_width_tolerance_emu: 1270
+    dash_style_tolerance: exact_match
+    arrowhead_tolerance: exact_match
+
+input_contract:
+  accepted_inputs:
+    - single image file
+    - future: multiple image files, one image per slide
+  image_constraints:
+    - The image content must be representable using native PPT primitives.
+    - Main supported objects: rectangles, rounded rectangles, ellipses, diamonds, arrows, lines, connectors, labels, containers.
+    - Unsupported objects must be explicitly flagged rather than silently approximated.
+  runtime_inputs:
+    - source_image_path
+    - output_pptx_path
+    - optional background_color
+    - optional slide_width
+    - optional slide_height
+    - optional fidelity_profile
+  default_canvas:
+    slide_width: 12192000
+    slide_height: 6858000
+    background_color: FFFFFF
+  coordinate_system:
+    unit: EMU
+    origin: top-left
+    x: left
+    y: top
+    cx: width
+    cy: height
+    integer_only: true
+
+output_contract:
+  primary_output:
+    type: pptx
+    editable: true
+    canvas_mode: white_canvas
+  intermediate_outputs:
+    - type: slide_specs_json
+      path: storage/tmp/replica_specs.json
+    - type: validation_report_json
+    - type: verification_report_json
+  canonical_generation_ir:
+    name: slide_specs
+    rationale: >-
+      The workflow emits the exact structure consumed by pptx_engine.generate_white_canvas,
+      avoiding a second internal IR layer.
+
+requirements:
+  functional:
+    - id: FR-001
+      text: The workflow must recognize PPT-native shapes and emit the exact corresponding native shape presets.
+    - id: FR-002
+      text: The workflow must recognize PPT-native connectors and preserve exact connector type, anchor side, and connectivity semantics.
+    - id: FR-003
+      text: The workflow must preserve visible text as editable text, not raster content.
+    - id: FR-004
+      text: The workflow must validate generated slide_specs before rendering.
+    - id: FR-005
+      text: The workflow must verify rendered PPT output against the intended spec after rendering.
+    - id: FR-006
+      text: The workflow must support deterministic re-rendering from the saved slide_specs artifact.
+    - id: FR-007
+      text: The workflow must expose stage outputs so later repair or retry can start from saved artifacts.
+    - id: FR-008
+      text: The workflow must preserve object ownership, containment semantics, and z-order relationships where they are visually determinable.
+    - id: FR-009
+      text: The workflow must explicitly classify unsupported objects instead of silently degrading them.
+  quality:
+    - id: QR-001
+      text: Shape count, connector count, text coverage, and object property equivalence must be measurable after render.
+    - id: QR-002
+      text: The workflow must prefer exact native equivalence over visual approximation.
+    - id: QR-003
+      text: Positioning and sizing error must remain within the defined EMU error budget after read-back verification.
+    - id: QR-004
+      text: The workflow must fail loud on unsupported structures instead of silently degrading them.
+    - id: QR-005
+      text: Text content and line-break structure should remain exact for supported text objects.
+    - id: QR-006
+      text: Style properties that are supported by native PPT must be preserved exactly.
+
+recognition_target_model:
+  canonical_object_types:
+    - node
+    - connector
+    - picture
+  preferred_native_targets:
+    nodes:
+      shape_type: node
+      preset_source: MSO_AUTO_SHAPE_TYPE or pptx_engine aliases
+    connectors:
+      shape_type: connector
+      preset_source: MSO_CONNECTOR_TYPE semantic names or pptx_engine aliases
+    floating_text:
+      encoding: node with no_fill=true and no_line=true
+    zones_or_containers:
+      encoding: node with no_fill=true and optional dash_style
+    ordering:
+      encoding: shapes array order must preserve intended z-order from back to front
+  prohibited_generation_patterns:
+    - Using a picture object to represent a diagram shape that is reproducible natively.
+    - Using freeform geometry as a default fallback for ordinary built-in shapes.
+    - Baking all text into a single background image.
+    - Replacing one built-in PPT shape with a visually similar but semantically different built-in shape when the exact shape is inferable.
+    - Dropping unsupported objects without emitting an explicit unsupported-object record.
+    - Omitting font_name, font_size, or font_bold from any shape that carries text. All three fields must be set explicitly; never rely on PPT theme defaults.
+    - Using connector_preset aliases (e.g. straightConnector1, bentConnector3) instead of canonical names (STRAIGHT, ELBOW, CURVE). Aliases pass validation but fail verify-stage type-mismatch checks.
+  font_style_rules:
+    mandatory_fields_when_text_present:
+      - font_name
+      - font_size
+      - font_bold
+    font_family:
+      chinese_dominant: "Microsoft YaHei"
+      english_dominant: "Segoe UI"
+      mixed: "Microsoft YaHei"
+    hierarchy:
+      L1_section_title:
+        applies_to: "band/layer title labels"
+        font_size_pt: "16–20"
+        font_bold: true
+      L2_group_title:
+        applies_to: "named sub-group headers inside a band"
+        font_size_pt: "12–14"
+        font_bold: true
+      L3_item:
+        applies_to: "primary functional box labels"
+        font_size_pt: "11–14"
+        font_bold: true
+      L4_annotation:
+        applies_to: "multi-line descriptions, leaf nodes, footnotes"
+        font_size_pt: "9–11"
+        font_bold: false
+
+object_contract:
+  required_node_fields:
+    - shape_type
+    - preset
+    - x
+    - y
+    - cx
+    - cy
+    - name
+  required_connector_fields:
+    - shape_type
+    - connector_preset
+    - source_name
+    - target_name
+    - name
+  recommended_node_fields:
+    - fill
+    - line_color
+    - line_width
+    - dash_style
+    - text
+    - font_name
+    - font_size
+    - font_bold
+    - text_align
+    - text_color
+    - no_fill
+    - no_line
+    - z_index
+  recommended_connector_fields:
+    - source_anchor_idx
+    - target_anchor_idx
+    - line_color
+    - line_width
+    - dash_style
+    - arrow
+    - head_type
+    - tail_type
+    - z_index
+  unsupported_object_record:
+    required_fields:
+      - source_region_description
+      - reason
+      - impact
+
+pipeline:
+  mode: staged
+  orchestration_owner: Copilot agent
+  max_repair_rounds: 2
+  stages:
+    - id: analyze
+      purpose: Convert source image semantics into slide_specs JSON.
+      inputs:
+        - source image
+        - shape_reference.md
+        - catalog.py output knowledge
+      outputs:
+        - replica_specs.json
+      rules:
+        - Identify all visible objects that participate in the intended diagram semantics.
+        - Choose the exact valid native PPT preset whenever inferable.
+        - Estimate geometry in EMU on the target canvas without relative drift.
+        - Preserve text separately and editably.
+        - Preserve z-order, containment, and connector-side semantics.
+        - Emit unsupported-object records when exact native equivalence is not possible.
+    - id: measure
+      purpose: >-
+        Use CV (OpenCV contour detection) and PIL (pixel color sampling) to
+        extract ground-truth geometry and fill colors from the source image,
+        then calibrate the LLM-estimated slide_specs with measured values.
+      inputs:
+        - source image
+        - "replica_specs.json from analyze stage"
+      outputs:
+        - "replica_specs.json with geometry and colors overwritten by measured values"
+        - "measure_report.json with match statistics and per-shape deltas"
+      rules:
+        - >-
+          Measurement is an overlay operation: it ONLY overwrites geometry
+          x, y, cx, cy and fill color for shapes that are successfully matched by CV.
+        - Unmatched shapes retain their LLM-estimated values unchanged.
+        - >-
+          Connectors, floating text, and other non-rectangular objects are passed through
+          without modification because CV cannot reliably detect them.
+        - >-
+          The matching algorithm uses center-distance plus area-similarity scoring
+          with a configurable threshold.
+        - The measure stage MUST NOT add, remove, or reorder shapes.
+        - >-
+          The measure stage MUST NOT alter shape_type, preset, name, text, or
+          connector topology fields.
+        - The measure stage MUST preserve the exact shape count and identity.
+      design_rationale: >-
+        LLM vision is strong at semantic understanding (what object is this,
+        what text does it contain, how are objects related) but weak at
+        pixel-precise geometry and color extraction. CV/PIL is the opposite:
+        strong at precise measurement but unable to understand semantics.
+        The measure stage bridges this gap by letting the LLM handle semantics
+        in the analyze stage, then correcting geometry and color with CV/PIL
+        measurements. This preserves the LLM's semantic decisions while
+        achieving pixel-accurate positioning.
+    - id: validate
+      purpose: Check slide_specs for schema, preset, geometry, and reference consistency.
+      inputs:
+        - replica_specs.json
+      outputs:
+        - validation_report_json
+      gate:
+        fail_on:
+          - invalid preset
+          - invalid connector references
+          - invalid color encoding
+          - invalid coordinate data type
+          - duplicate object names
+          - missing required object fields
+          - missing anchor data when the source semantics require anchored connectors
+    - id: render
+      purpose: Render validated slide_specs to PPTX using pptx_engine.
+      inputs:
+        - replica_specs.json
+      outputs:
+        - output.pptx
+    - id: verify
+      purpose: Read back the rendered PPTX and compare it against the intended spec.
+      inputs:
+        - replica_specs.json
+        - output.pptx
+      outputs:
+        - verification_report_json
+      checks:
+        - shape_count
+        - connector_count
+        - text_coverage
+        - coordinate_deviation
+        - size_deviation
+        - z_order_consistency
+        - preset_equivalence
+        - connector_type_equivalence
+        - anchor_side_equivalence
+        - style_property_equivalence
+        - unsupported_object_disclosure
+    - id: repair
+      purpose: Apply bounded fixes to the spec when validation or verification reveals actionable issues.
+      optional: true
+      bounded_by: max_repair_rounds
+
+implementation_mechanism:
+  execution_model:
+    type: agent_driven_pipeline
+    description: >-
+      Copilot acts as the orchestrator for recognition and repair decisions.
+      Python tools in this directory execute deterministic validation, rendering, and verification.
+  toolchain:
+    catalog:
+      file: catalog.py
+      responsibility: Enumerate valid shapes, connectors, dash styles, and anchors.
+    measure:
+      file: measure.py
+      responsibility: >-
+        Run CV rectangle extraction and PIL color sampling on the source image,
+        match detected regions to existing slide_specs shapes by proximity,
+        and overwrite geometry and fill color with measured values.
+      dependencies:
+        - opencv-python (cv2)
+        - Pillow (PIL)
+      cli: >-
+        python measure.py <source_image> <specs.json> [--out-specs <calibrated.json>] [--out-report <report.json>] [--debug-image <debug.png>]
+    validate:
+      file: validate.py
+      responsibility: Enforce static consistency of slide_specs.
+    render:
+      file: render.py
+      responsibility: Call pptx_engine.generate_white_canvas on the final slide_specs.
+    verify:
+      file: verify.py
+      responsibility: Compare rendered PPT content with intended spec structure.
+  rendering_dependency:
+    file: ../../pptx_engine.py
+    allowed_usage:
+      - generate_white_canvas
+      - native PPT rendering support
+    forbidden_usage:
+      - any code path under workflows/image_replication
+  artifact_paths:
+    specs: storage/tmp/replica_specs.json
+    measured_specs: storage/tmp/replica_specs.json  # measure overwrites in-place
+    measure_report: storage/tmp/replica_measure_report.json
+    rendered_pptx: storage/tmp/replica_output.pptx
+    validation_report: storage/tmp/replica_validation_report.json
+    verification_report: storage/tmp/replica_verification_report.json
+
+constraints:
+  architectural:
+    - The workflow must remain fully independent from workflows/image_replication.
+    - The workflow may reuse project-level shared infrastructure such as pptx_engine and python-pptx.
+    - No external LLM SDK or API key dependency is allowed in the core workflow definition.
+    - Pipeline stages must remain separable and individually runnable.
+  data:
+    - slide_specs is the canonical intermediate artifact.
+    - All coordinates must be integers in EMU.
+    - All colors must be 6-digit RGB hex without a leading '#'.
+    - Every generated object name must be unique within the document.
+    - Shapes array order must preserve intended back-to-front z-order.
+  generation:
+    - Native PPT objects are mandatory whenever feasible.
+    - Text must remain editable.
+    - Connector endpoints must reference named source and target objects.
+    - Exact preset identity is mandatory for inferable supported objects.
+    - Exact connector kind is mandatory for inferable supported connectors.
+    - Exact style values are mandatory for supported native properties.
+    - Validation must run before render.
+    - Verification must run after render.
+  delivery:
+    - The final PPTX must open successfully in PowerPoint.
+    - The generated file must be usable for further manual editing.
+    - The generated file must remain inspectable as native PPT objects rather than raster surrogates.
+
+current_scope:
+  included:
+    - single-slide image replication
+    - rectangles and rounded rectangles
+    - ellipses and diamonds
+    - simple block arrows
+    - straight, elbow, and curved connectors
+    - floating labels
+    - dashed container zones
+    - editable text inside shapes
+  excluded:
+    - grouped object semantics
+    - smartart reconstruction
+    - chart reconstruction
+    - table reconstruction
+    - arbitrary freeform vector tracing
+    - text rotation fidelity
+    - pixel-level visual diff against the source image
+
+acceptance_gates:
+  minimum:
+    - slide_specs validates with no errors
+    - rendered PPTX is produced successfully
+    - rendered PPTX opens successfully
+    - verification returns matching shape and connector counts for supported objects
+    - verification reports exact text coverage for supported text objects
+    - verification reports no preset substitutions for supported inferable objects
+    - verification reports geometry deviation within the defined error budget
+    - verification reports exact connector kind equivalence for supported connectors
+  stretch:
+    - exact z-order preservation after read-back
+    - exact style-property preservation for supported native properties
+    - bounded repair loop resolves simple issues automatically
+
+evolution_rules:
+  - Any new supported object family must be added to current_scope.included and recognition_target_model.
+  - Any new exclusion removed from scope must be reflected in acceptance_gates.
+  - If a new intermediate artifact is introduced, output_contract must be updated.
+  - If rendering stops using slide_specs as the canonical IR, this spec must be revised first.
+
+enhancement_roadmap:
+  description: >-
+    Staged plan to close the gap between current LLM-driven estimation
+    and 1:1 exact replication. Each step is additive — it augments
+    the pipeline without removing existing stages or breaking existing contracts.
+  steps:
+    - id: step_1
+      name: CV geometry measurement
+      status: implementing
+      description: >-
+        Insert a MEASURE stage after ANALYZE that uses OpenCV contour detection
+        to extract pixel-accurate bounding boxes and PIL to sample fill colors,
+        then calibrates the LLM-estimated slide_specs with measured values.
+    - id: step_2
+      name: PIL color sampling
+      status: planned
+      description: Extend measure stage to also calibrate line_color, text_color, and border colors.
+    - id: step_3
+      name: OCR text extraction
+      status: planned
+      description: Use OCR to verify and correct text content, and detect font size and style.
+    - id: step_4
+      name: Shape classification enhancement
+      status: planned
+      description: Use CV corner detection to auto-correct preset (e.g. rounded vs sharp corners).
+    - id: step_5
+      name: Connector topology inference
+      status: planned
+      description: Use endpoint proximity matching and anchor side inference for connectors.
+    - id: step_6
+      name: Closed-loop auto-correction
+      status: planned
+      description: When verify fails, automatically apply CV-measured corrections and re-render.
+
+test_governance:
+  principles:
+    - >-
+      Every E2E test must execute the full pipeline as defined: analyze → measure → validate → render → verify.
+      No stage may be skipped or substituted.
+    - >-
+      The ANALYZE stage must start from the source image. The LLM must analyze the image
+      and write slide_specs JSON from scratch. Using a pre-written generator script is NOT
+      a valid substitute for the ANALYZE stage in E2E testing.
+    - >-
+      No intermediate artifacts from prior runs may be reused. Each E2E run produces
+      all artifacts fresh.
+    - >-
+      The canonical source image for each test case must be a real screenshot,
+      never a synthetic image rendered from specs.
+    - >-
+      All E2E runs must report the full verify summary to allow regression comparison.
+  e2e_test_cases:
+    - id: architecture-layers-e2e
+      source_image: ppts/architecture-layers-e2e/source_image.png
+      description: >-
+        5-layer architecture diagram with sidebars, group headers, item boxes,
+        vertical arrows, and dashed container zone. ~50 shapes, ~45 text elements.

@@ -1,0 +1,780 @@
+{
+  "templateId": "light-purple",
+  "templateName": "light-purple",
+  "source": {
+    "filePath": "/Volumes/work/04 \u4ea7\u54c1\u4f53\u7cfb/\u5ba3\u53d1\u8d44\u6599/\u6574\u4f53\u4ecb\u7ecd/\u6a21\u7248/\u989c\u82720326.pptx",
+    "type": "pptx"
+  },
+  "theme": {
+    "colorScheme": {
+      "lt1": "FFFFFF",
+      "dk1": "000000",
+      "lt2": "E7E6E6",
+      "dk2": "44546A",
+      "accent1": "4874CB",
+      "accent2": "EE822F",
+      "accent3": "F2BA02",
+      "accent4": "75BD42",
+      "accent5": "30C0B4",
+      "accent6": "E54C5E",
+      "hlink": "0026E5",
+      "folHlink": "7E1FAD"
+    },
+    "semanticRoles": {
+      "textLight": "FFFFFF",
+      "textDark": "000000",
+      "backgroundLight": "E7E6E6",
+      "backgroundDark": "44546A",
+      "shape1": "4874CB",
+      "shape2": "EE822F",
+      "shape3": "F2BA02",
+      "shape4": "75BD42",
+      "shape5": "30C0B4",
+      "shape6": "E54C5E"
+    }
+  },
+  "masters": [
+    {
+      "file": "ppt/slideMasters/slideMaster1.xml",
+      "clrMap": {
+        "bg1": "lt1",
+        "tx1": "dk1",
+        "bg2": "lt2",
+        "tx2": "dk2",
+        "accent1": "accent1",
+        "accent2": "accent2",
+        "accent3": "accent3",
+        "accent4": "accent4",
+        "accent5": "accent5",
+        "accent6": "accent6",
+        "hlink": "hlink",
+        "folHlink": "folHlink"
+      },
+      "layoutCount": 11,
+      "layouts": [
+        {
+          "file": "ppt/slideLayouts/slideLayout1.xml",
+          "type": "secHead",
+          "preserve": "1",
+          "matchingName": null,
+          "name": "\u4e3b\u5185\u5bb9",
+          "placeholderCount": 3,
+          "placeholders": [
+            {
+              "shapeType": "sp",
+              "shapeId": "3",
+              "shapeName": "\u6587\u672c\u5360\u4f4d\u7b26 2",
+              "phType": "body",
+              "phIdx": "1",
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u526f\u6807\u9898",
+              "x": 3031331,
+              "y": 441568,
+              "cx": 5826443,
+              "cy": 215303
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "6",
+              "shapeName": "\u706f\u7247\u7f16\u53f7\u5360\u4f4d\u7b26 5",
+              "phType": "sldNum",
+              "phIdx": "12",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null,
+              "x": 8604250,
+              "y": 4805680,
+              "cx": 329565,
+              "cy": 237490
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "2",
+              "shapeName": "\u6807\u9898 1",
+              "phType": "title",
+              "phIdx": null,
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u7ae0\u8282\u6807\u9898",
+              "x": 3112770,
+              "y": 84311,
+              "cx": 5825966,
+              "cy": 340578
+            }
+          ]
+        },
+        {
+          "file": "ppt/slideLayouts/slideLayout2.xml",
+          "type": "title",
+          "preserve": "1",
+          "matchingName": null,
+          "name": "\u6807\u9898\u5e7b\u706f\u7247",
+          "placeholderCount": 3,
+          "placeholders": [
+            {
+              "shapeType": "sp",
+              "shapeId": "3",
+              "shapeName": "\u526f\u6807\u9898 2",
+              "phType": "subTitle",
+              "phIdx": "1",
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6bcd\u7248\u526f\u6807\u9898\u6837\u5f0f",
+              "x": 899100,
+              "y": 2670767,
+              "cx": 7349400,
+              "cy": 1104493
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "7",
+              "shapeName": "\u706f\u7247\u7f16\u53f7\u5360\u4f4d\u7b26 6",
+              "phType": "sldNum",
+              "phIdx": "12",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null,
+              "x": 8604250,
+              "y": 4805680,
+              "cx": 329565,
+              "cy": 237490
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "2",
+              "shapeName": "\u6807\u9898 1",
+              "phType": "ctrTitle",
+              "phIdx": null,
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6bcd\u7248\u6807\u9898\u6837\u5f0f",
+              "x": 899100,
+              "y": 685920,
+              "cx": 7349400,
+              "cy": 1928137
+            }
+          ]
+        },
+        {
+          "file": "ppt/slideLayouts/slideLayout3.xml",
+          "type": "obj",
+          "preserve": "1",
+          "matchingName": null,
+          "name": "\u6807\u9898\u548c\u5185\u5bb9",
+          "placeholderCount": 3,
+          "placeholders": [
+            {
+              "shapeType": "sp",
+              "shapeId": "8",
+              "shapeName": "\u6587\u672c\u5360\u4f4d\u7b26 7",
+              "phType": "body",
+              "phIdx": "1",
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u526f\u6807\u9898",
+              "x": 3031331,
+              "y": 441568,
+              "cx": 5826443,
+              "cy": 215303
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "9",
+              "shapeName": "\u706f\u7247\u7f16\u53f7\u5360\u4f4d\u7b26 8",
+              "phType": "sldNum",
+              "phIdx": "12",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null,
+              "x": 8604250,
+              "y": 4805680,
+              "cx": 329565,
+              "cy": 237490
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "7",
+              "shapeName": "\u6807\u9898 6",
+              "phType": "title",
+              "phIdx": null,
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u7ae0\u8282\u6807\u9898",
+              "x": 3112770,
+              "y": 84311,
+              "cx": 5825966,
+              "cy": 340578
+            }
+          ]
+        },
+        {
+          "file": "ppt/slideLayouts/slideLayout4.xml",
+          "type": "twoObj",
+          "preserve": "1",
+          "matchingName": null,
+          "name": "\u4e24\u680f\u5185\u5bb9",
+          "placeholderCount": 5,
+          "placeholders": [
+            {
+              "shapeType": "sp",
+              "shapeId": "3",
+              "shapeName": "\u5185\u5bb9\u5360\u4f4d\u7b26 2",
+              "phType": "body",
+              "phIdx": "1",
+              "phOrient": null,
+              "phSz": "half",
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6bcd\u7248\u6587\u672c\u6837\u5f0f\u7b2c\u4e8c\u7ea7\u7b2c\u4e09\u7ea7\u7b2c\u56db\u7ea7\u7b2c\u4e94\u7ea7",
+              "x": 456300,
+              "y": 1126097,
+              "cx": 3882600,
+              "cy": 3561923
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "4",
+              "shapeName": "\u5185\u5bb9\u5360\u4f4d\u7b26 3",
+              "phType": "body",
+              "phIdx": "2",
+              "phOrient": null,
+              "phSz": "half",
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6bcd\u7248\u6587\u672c\u6837\u5f0f\u7b2c\u4e8c\u7ea7\u7b2c\u4e09\u7ea7\u7b2c\u56db\u7ea7\u7b2c\u4e94\u7ea7",
+              "x": 4808700,
+              "y": 1126097,
+              "cx": 3882600,
+              "cy": 3561923
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "10",
+              "shapeName": "\u706f\u7247\u7f16\u53f7\u5360\u4f4d\u7b26 9",
+              "phType": "sldNum",
+              "phIdx": "12",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null,
+              "x": 8604250,
+              "y": 4805680,
+              "cx": 329565,
+              "cy": 237490
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "9",
+              "shapeName": "\u6587\u672c\u5360\u4f4d\u7b26 8",
+              "phType": "body",
+              "phIdx": "13",
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u526f\u6807\u9898",
+              "x": 3031331,
+              "y": 441568,
+              "cx": 5826443,
+              "cy": 215303
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "8",
+              "shapeName": "\u6807\u9898 7",
+              "phType": "title",
+              "phIdx": null,
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u7ae0\u8282\u6807\u9898",
+              "x": 3112770,
+              "y": 84311,
+              "cx": 5825966,
+              "cy": 340578
+            }
+          ]
+        },
+        {
+          "file": "ppt/slideLayouts/slideLayout5.xml",
+          "type": "twoTxTwoObj",
+          "preserve": "1",
+          "matchingName": null,
+          "name": "\u6bd4\u8f83",
+          "placeholderCount": 7,
+          "placeholders": [
+            {
+              "shapeType": "sp",
+              "shapeId": "3",
+              "shapeName": "\u6587\u672c\u5360\u4f4d\u7b26 2",
+              "phType": "body",
+              "phIdx": "1",
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6587\u672c",
+              "x": 456300,
+              "y": 1053184,
+              "cx": 4006800,
+              "cy": 310554
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "4",
+              "shapeName": "\u5185\u5bb9\u5360\u4f4d\u7b26 3",
+              "phType": "body",
+              "phIdx": "2",
+              "phOrient": null,
+              "phSz": "half",
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6bcd\u7248\u6587\u672c\u6837\u5f0f\u7b2c\u4e8c\u7ea7\u7b2c\u4e09\u7ea7\u7b2c\u56db\u7ea7\u7b2c\u4e94\u7ea7",
+              "x": 456300,
+              "y": 1390743,
+              "cx": 4006800,
+              "cy": 3297277
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "5",
+              "shapeName": "\u6587\u672c\u5360\u4f4d\u7b26 4",
+              "phType": "body",
+              "phIdx": "3",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6587\u672c",
+              "x": 4676813,
+              "y": 1053184,
+              "cx": 4006800,
+              "cy": 310554
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "6",
+              "shapeName": "\u5185\u5bb9\u5360\u4f4d\u7b26 5",
+              "phType": "body",
+              "phIdx": "4",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6bcd\u7248\u6587\u672c\u6837\u5f0f\u7b2c\u4e8c\u7ea7\u7b2c\u4e09\u7ea7\u7b2c\u56db\u7ea7\u7b2c\u4e94\u7ea7",
+              "x": 4676813,
+              "y": 1390743,
+              "cx": 4006800,
+              "cy": 3297277
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "12",
+              "shapeName": "\u706f\u7247\u7f16\u53f7\u5360\u4f4d\u7b26 11",
+              "phType": "sldNum",
+              "phIdx": "12",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null,
+              "x": 8604250,
+              "y": 4805680,
+              "cx": 329565,
+              "cy": 237490
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "11",
+              "shapeName": "\u6587\u672c\u5360\u4f4d\u7b26 10",
+              "phType": "body",
+              "phIdx": "13",
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u526f\u6807\u9898",
+              "x": 3031331,
+              "y": 441568,
+              "cx": 5826443,
+              "cy": 215303
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "10",
+              "shapeName": "\u6807\u9898 9",
+              "phType": "title",
+              "phIdx": null,
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u7ae0\u8282\u6807\u9898",
+              "x": 3112770,
+              "y": 84311,
+              "cx": 5825966,
+              "cy": 340578
+            }
+          ]
+        },
+        {
+          "file": "ppt/slideLayouts/slideLayout6.xml",
+          "type": "titleOnly",
+          "preserve": "1",
+          "matchingName": null,
+          "name": "\u4ec5\u6807\u9898",
+          "placeholderCount": 3,
+          "placeholders": [
+            {
+              "shapeType": "sp",
+              "shapeId": "7",
+              "shapeName": "\u6587\u672c\u5360\u4f4d\u7b26 6",
+              "phType": "body",
+              "phIdx": "1",
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u526f\u6807\u9898",
+              "x": 3031331,
+              "y": 441568,
+              "cx": 5826443,
+              "cy": 215303
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "8",
+              "shapeName": "\u706f\u7247\u7f16\u53f7\u5360\u4f4d\u7b26 7",
+              "phType": "sldNum",
+              "phIdx": "12",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null,
+              "x": 8604250,
+              "y": 4805680,
+              "cx": 329565,
+              "cy": 237490
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "6",
+              "shapeName": "\u6807\u9898 5",
+              "phType": "title",
+              "phIdx": null,
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u7ae0\u8282\u6807\u9898",
+              "x": 3112770,
+              "y": 84311,
+              "cx": 5825966,
+              "cy": 340578
+            }
+          ]
+        },
+        {
+          "file": "ppt/slideLayouts/slideLayout7.xml",
+          "type": "blank",
+          "preserve": "1",
+          "matchingName": null,
+          "name": "\u7a7a\u767d",
+          "placeholderCount": 3,
+          "placeholders": [
+            {
+              "shapeType": "sp",
+              "shapeId": "9",
+              "shapeName": "\u6587\u672c\u5360\u4f4d\u7b26 8",
+              "phType": "body",
+              "phIdx": "1",
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u526f\u6807\u9898",
+              "x": 3031331,
+              "y": 441568,
+              "cx": 5826443,
+              "cy": 215303
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "10",
+              "shapeName": "\u706f\u7247\u7f16\u53f7\u5360\u4f4d\u7b26 9",
+              "phType": "sldNum",
+              "phIdx": "12",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null,
+              "x": 8604250,
+              "y": 4805680,
+              "cx": 329565,
+              "cy": 237490
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "8",
+              "shapeName": "\u6807\u9898 7",
+              "phType": "title",
+              "phIdx": null,
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u7ae0\u8282\u6807\u9898",
+              "x": 3112770,
+              "y": 84311,
+              "cx": 5825966,
+              "cy": 340578
+            }
+          ]
+        },
+        {
+          "file": "ppt/slideLayouts/slideLayout8.xml",
+          "type": null,
+          "preserve": "1",
+          "matchingName": null,
+          "name": "\u56fe\u7247\u4e0e\u6807\u9898",
+          "placeholderCount": 5,
+          "placeholders": [
+            {
+              "shapeType": "sp",
+              "shapeId": "3",
+              "shapeName": "\u56fe\u7247\u5360\u4f4d\u7b26 2",
+              "phType": "pic",
+              "phIdx": "1",
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": null,
+              "x": 456300,
+              "y": 1166604,
+              "cx": 3924808,
+              "cy": 3456605
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "4",
+              "shapeName": "\u6587\u672c\u5360\u4f4d\u7b26 3",
+              "phType": "body",
+              "phIdx": "2",
+              "phOrient": null,
+              "phSz": "half",
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6bcd\u7248\u6587\u672c\u6837\u5f0f",
+              "x": 4762800,
+              "y": 1166604,
+              "cx": 3920400,
+              "cy": 3456605
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "10",
+              "shapeName": "\u706f\u7247\u7f16\u53f7\u5360\u4f4d\u7b26 9",
+              "phType": "sldNum",
+              "phIdx": "12",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null,
+              "x": 8604250,
+              "y": 4805680,
+              "cx": 329565,
+              "cy": 237490
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "8",
+              "shapeName": "\u6587\u672c\u5360\u4f4d\u7b26 7",
+              "phType": "body",
+              "phIdx": "13",
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u526f\u6807\u9898",
+              "x": 3031331,
+              "y": 441568,
+              "cx": 5826443,
+              "cy": 215303
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "2",
+              "shapeName": "\u6807\u9898 1",
+              "phType": "title",
+              "phIdx": null,
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u7ae0\u8282\u6807\u9898",
+              "x": 3112770,
+              "y": 84311,
+              "cx": 5825966,
+              "cy": 340578
+            }
+          ]
+        },
+        {
+          "file": "ppt/slideLayouts/slideLayout9.xml",
+          "type": "vertTitleAndTx",
+          "preserve": "1",
+          "matchingName": null,
+          "name": "\u7ad6\u6392\u6807\u9898\u4e0e\u6587\u672c",
+          "placeholderCount": 5,
+          "placeholders": [
+            {
+              "shapeType": "sp",
+              "shapeId": "3",
+              "shapeName": "\u7ad6\u6392\u6587\u5b57\u5360\u4f4d\u7b26 2",
+              "phType": "body",
+              "phIdx": "1",
+              "phOrient": "vert",
+              "phSz": null,
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6bcd\u7248\u6587\u672c\u6837\u5f0f\u7b2c\u4e8c\u7ea7\u7b2c\u4e09\u7ea7\u7b2c\u56db\u7ea7\u7b2c\u4e94\u7ea7",
+              "x": 685800,
+              "y": 685920,
+              "cx": 6876900,
+              "cy": 3772560
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "4",
+              "shapeName": "\u65e5\u671f\u5360\u4f4d\u7b26 3",
+              "phType": "dt",
+              "phIdx": "10",
+              "phOrient": null,
+              "phSz": "half",
+              "sampleText": null
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "5",
+              "shapeName": "\u9875\u811a\u5360\u4f4d\u7b26 4",
+              "phType": "ftr",
+              "phIdx": "11",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "6",
+              "shapeName": "\u706f\u7247\u7f16\u53f7\u5360\u4f4d\u7b26 5",
+              "phType": "sldNum",
+              "phIdx": "12",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "2",
+              "shapeName": "\u7ad6\u6392\u6807\u9898 1",
+              "phType": "title",
+              "phIdx": null,
+              "phOrient": "vert",
+              "phSz": null,
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6807\u9898",
+              "x": 7676100,
+              "y": 685920,
+              "cx": 783000,
+              "cy": 3772560
+            }
+          ]
+        },
+        {
+          "file": "ppt/slideLayouts/slideLayout10.xml",
+          "type": null,
+          "preserve": "1",
+          "matchingName": null,
+          "name": "\u5185\u5bb9",
+          "placeholderCount": 4,
+          "placeholders": [
+            {
+              "shapeType": "sp",
+              "shapeId": "3",
+              "shapeName": "\u65e5\u671f\u5360\u4f4d\u7b26 2",
+              "phType": "dt",
+              "phIdx": "10",
+              "phOrient": null,
+              "phSz": "half",
+              "sampleText": null
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "4",
+              "shapeName": "\u9875\u811a\u5360\u4f4d\u7b26 3",
+              "phType": "ftr",
+              "phIdx": "11",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "5",
+              "shapeName": "\u706f\u7247\u7f16\u53f7\u5360\u4f4d\u7b26 4",
+              "phType": "sldNum",
+              "phIdx": "12",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "7",
+              "shapeName": "\u5185\u5bb9\u5360\u4f4d\u7b26 6",
+              "phType": "body",
+              "phIdx": "13",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6bcd\u7248\u6587\u672c\u6837\u5f0f\u7b2c\u4e8c\u7ea7\u7b2c\u4e09\u7ea7\u7b2c\u56db\u7ea7\u7b2c\u4e94\u7ea7",
+              "x": 456300,
+              "y": 580602,
+              "cx": 8229600,
+              "cy": 4112819
+            }
+          ]
+        },
+        {
+          "file": "ppt/slideLayouts/slideLayout11.xml",
+          "type": null,
+          "preserve": "1",
+          "matchingName": null,
+          "name": "\u672b\u5c3e\u5e7b\u706f\u7247",
+          "placeholderCount": 5,
+          "placeholders": [
+            {
+              "shapeType": "sp",
+              "shapeId": "3",
+              "shapeName": "\u65e5\u671f\u5360\u4f4d\u7b26 2",
+              "phType": "dt",
+              "phIdx": "10",
+              "phOrient": null,
+              "phSz": "half",
+              "sampleText": null
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "4",
+              "shapeName": "\u9875\u811a\u5360\u4f4d\u7b26 3",
+              "phType": "ftr",
+              "phIdx": "11",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "5",
+              "shapeName": "\u706f\u7247\u7f16\u53f7\u5360\u4f4d\u7b26 4",
+              "phType": "sldNum",
+              "phIdx": "12",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": null
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "7",
+              "shapeName": "\u6587\u672c\u5360\u4f4d\u7b26 6",
+              "phType": "body",
+              "phIdx": "13",
+              "phOrient": null,
+              "phSz": "quarter",
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6bcd\u7248\u6587\u672c\u6837\u5f0f",
+              "x": 899100,
+              "y": 2670767,
+              "cx": 7349400,
+              "cy": 378066
+            },
+            {
+              "shapeType": "sp",
+              "shapeId": "2",
+              "shapeName": "\u6807\u9898 1",
+              "phType": "title",
+              "phIdx": null,
+              "phOrient": null,
+              "phSz": null,
+              "sampleText": "\u5355\u51fb\u6b64\u5904\u7f16\u8f91\u6807\u9898",
+              "x": 899100,
+              "y": 1798515,
+              "cx": 7349400,
+              "cy": 829045
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "constraints": {
+    "noHardcodedThemeColors": true,
+    "allowReservedSemanticColorsOnly": true
+  }
+}

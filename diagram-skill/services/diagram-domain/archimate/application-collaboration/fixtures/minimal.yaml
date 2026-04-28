@@ -1,0 +1,41 @@
+diagram_type: application-collaboration
+title: Customer Systems Collaboration
+strict: true
+nodes:
+  - id: app_crm
+    type: application_component
+    label: CRM
+    domain: Customer
+  - id: api_customer
+    type: application_interface
+    label: Customer API
+    domain: Customer
+  - id: service_profile
+    type: application_service
+    label: Profile Service
+    domain: Customer
+  - id: data_profile
+    type: data_object
+    label: Customer Profile
+    domain: Customer
+  - id: app_order
+    type: application_component
+    label: Order System
+    domain: Order
+edges:
+  - id: e1
+    type: serving
+    source: app_crm
+    target: api_customer
+  - id: e2
+    type: serving
+    source: api_customer
+    target: service_profile
+  - id: e3
+    type: access
+    source: service_profile
+    target: data_profile
+  - id: e4
+    type: flow
+    source: app_crm
+    target: app_order

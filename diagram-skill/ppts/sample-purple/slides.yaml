@@ -1,0 +1,66 @@
+# Sample slide config for light-purple template
+# Usage: cd ppts/sample-purple && python generate.py
+
+slides:
+  # 1. Title slide (标题幻灯片)
+  - layout: slideLayout2.xml
+    content:
+      ctrTitle: "XDeck 产品介绍"
+      subTitle: "基于模版的智能PPT生成引擎"
+
+  # 2. Section header (主内容)
+  - layout: slideLayout1.xml
+    content:
+      title: "第一章：产品概述"
+      body: "了解 XDeck 的核心能力与架构设计"
+
+  # 3. Title + Content (标题和内容)
+  - layout: slideLayout3.xml
+    content:
+      title: "核心功能"
+      body:
+        - "✓ 母版驱动：从母版提取主题色与布局"
+        - "✓ 多模版支持：light-purple / light-cyan 等"
+        - "✓ YAML/JSON 配置：数据驱动 slide 生成"
+        - "✓ 占位符自动填充：标题、副标题、正文"
+        - "✓ 自定义图形注入：矩形、椭圆、文本框"
+
+  # 4. Two-column content (两栏内容)
+  - layout: slideLayout4.xml
+    content:
+      title: "技术架构"
+      "1": "前端能力\n- 图表绘制引擎\n- 布局算法 (ELK/Dagre)\n- SVG渲染"
+      "2": "后端能力\n- 模版解析器\n- OOXML 操作\n- PPTX 打包验证"
+
+  # 5. Title only + custom shapes (仅标题)
+  - layout: slideLayout6.xml
+    content:
+      title: "系统架构图"
+    shapes:
+      - preset: roundRect
+        x: 1000000
+        y: 1500000
+        cx: 2500000
+        cy: 800000
+        fill: "4874CB"
+        text: "Template Domain"
+      - preset: roundRect
+        x: 4000000
+        y: 1500000
+        cx: 2500000
+        cy: 800000
+        fill: "EE822F"
+        text: "Diagram Domain"
+      - preset: roundRect
+        x: 2500000
+        y: 3000000
+        cx: 2500000
+        cy: 800000
+        fill: "75BD42"
+        text: "PPTX Engine"
+
+  # 6. Ending slide (末尾幻灯片)
+  - layout: slideLayout11.xml
+    content:
+      title: "感谢观看"
+      body: "XDeck — 让每一张幻灯片都恰到好处"

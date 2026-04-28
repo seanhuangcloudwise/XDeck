@@ -1,0 +1,633 @@
+{
+  "total_shapes": 50,
+  "measurable": 43,
+  "matched": 40,
+  "skipped": 7,
+  "unmatched": 3,
+  "slides": [
+    {
+      "slide_index": 0,
+      "matches": [
+        {
+          "name": "sidebar_left",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "sidebar_right",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "band_1",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 2794547,
+          "best_center_dist": 2308310,
+          "best_area_ratio": 3.431
+        },
+        {
+          "name": "band_2",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "band_3",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "band_4",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "band_5",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 3301712,
+          "best_center_dist": 2928522,
+          "best_area_ratio": 2.866
+        },
+        {
+          "name": "lbl_1",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_2",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_3",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_4",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_5",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "r1_g1_hdr",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r1_g2_hdr",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r1_需求输入",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r1_提纲确认",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r1_品牌一致",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r1_可交付PPT",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_learn_hdr",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_generate_hdr",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_qa_hdr",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_样式提取",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_结构抽取",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_规则沉淀",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_内容编排",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_版式映射",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_图形装配",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_质量门禁",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_XML精修",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r2_局部重生成",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r3_g1_hdr",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r3_g2_hdr",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r3_Knowledge_Base",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r3_Skill_Library",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r3_Master_Library",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r3_Loader_Registry",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r3_BuildContext",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r3_QA_Evidence",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r4_sub_hdr",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "r4_Config_YAML",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r4_Master_PPTX",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r4_Spec_Loader_Spec",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 2743561,
+          "best_center_dist": 1565716,
+          "best_area_ratio": 6.889
+        },
+        {
+          "name": "r5_sub_hdr",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "r5_PPTX产物",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r5_验证报告",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r5_回归矩阵",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "arrow_达成",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "arrow_支撑",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "arrow_驱动",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        },
+        {
+          "name": "arrow_输出",
+          "matched": true,
+          "score": 0,
+          "center_dist": 0,
+          "area_ratio": 1.0,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 0,
+            "dcy": 0
+          },
+          "fill_change": null
+        }
+      ]
+    }
+  ]
+}

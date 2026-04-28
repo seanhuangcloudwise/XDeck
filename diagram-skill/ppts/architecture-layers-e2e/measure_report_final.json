@@ -1,0 +1,750 @@
+{
+  "total_shapes": 50,
+  "measurable": 43,
+  "matched": 20,
+  "skipped": 7,
+  "unmatched": 23,
+  "slides": [
+    {
+      "slide_index": 0,
+      "global_normalization": {
+        "enabled": true,
+        "sx": 0.9359,
+        "sy": 1.1032
+      },
+      "matches": [
+        {
+          "name": "sidebar_left",
+          "matched": true,
+          "score": 846234,
+          "center_dist": 821293,
+          "area_ratio": 1.125,
+          "delta": {
+            "dx": 797442,
+            "dy": 474367,
+            "dcx": 33402,
+            "dcy": -1165005
+          },
+          "fill_change": {
+            "old": "2D2339",
+            "new": "1B2A3D"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "sidebar_right",
+          "matched": true,
+          "score": 571404,
+          "center_dist": 546463,
+          "area_ratio": 1.125,
+          "delta": {
+            "dx": -552358,
+            "dy": 474367,
+            "dcx": 33402,
+            "dcy": -1165005
+          },
+          "fill_change": {
+            "old": "2D2339",
+            "new": "1B2A3D"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "band_1",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "cv_evidence": {
+            "approx_vertices": 0,
+            "cv_native_family": null
+          }
+        },
+        {
+          "name": "band_2",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "cv_evidence": {
+            "approx_vertices": 0,
+            "cv_native_family": null
+          }
+        },
+        {
+          "name": "band_3",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "cv_evidence": {
+            "approx_vertices": 0,
+            "cv_native_family": null
+          }
+        },
+        {
+          "name": "band_4",
+          "matched": true,
+          "score": 195953,
+          "center_dist": 177268,
+          "area_ratio": 1.093,
+          "delta": {
+            "dx": 935721,
+            "dy": 80632,
+            "dcx": -1598200,
+            "dcy": 64643
+          },
+          "fill_change": {
+            "old": "E8D5F0",
+            "new": "E5D2FE"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "band_5",
+          "matched": true,
+          "score": 247510,
+          "center_dist": 246389,
+          "area_ratio": 1.006,
+          "delta": {
+            "dx": 844746,
+            "dy": 137995,
+            "dcx": -1416250,
+            "dcy": 134093
+          },
+          "fill_change": {
+            "old": "FFFFFF",
+            "new": "E5D2FE"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "lbl_1",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "lbl_2",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "lbl_3",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "lbl_4",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "lbl_5",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "r1_g1_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 757475,
+          "best_center_dist": 755586,
+          "best_area_ratio": 1.009,
+          "cv_evidence": {
+            "approx_vertices": 5,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r1_g2_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 926053,
+          "best_center_dist": 710945,
+          "best_area_ratio": 2.076,
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r1_需求输入",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "cv_evidence": {
+            "approx_vertices": 0,
+            "cv_native_family": null
+          }
+        },
+        {
+          "name": "r1_提纲确认",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 756234,
+          "best_center_dist": 300173,
+          "best_area_ratio": 3.28,
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r1_品牌一致",
+          "matched": true,
+          "score": 244550,
+          "center_dist": 214294,
+          "area_ratio": 1.151,
+          "delta": {
+            "dx": 207920,
+            "dy": 111263,
+            "dcx": -202857,
+            "dcy": 149395
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 7,
+            "cv_native_family": "ROUNDED_RECTANGLE_or_BLOCK_ARROW"
+          }
+        },
+        {
+          "name": "r1_可交付PPT",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1723652,
+          "best_center_dist": 1545421,
+          "best_area_ratio": 1.891,
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r2_learn_hdr",
+          "matched": true,
+          "score": 626486,
+          "center_dist": 614320,
+          "area_ratio": 1.061,
+          "delta": {
+            "dx": 1031074,
+            "dy": -540935,
+            "dcx": -1239563,
+            "dcy": 169230
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r2_generate_hdr",
+          "matched": true,
+          "score": 1061882,
+          "center_dist": 1049716,
+          "area_ratio": 1.061,
+          "delta": {
+            "dx": -325563,
+            "dy": -540935,
+            "dcx": -1239563,
+            "dcy": 169230
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r2_qa_hdr",
+          "matched": true,
+          "score": 474891,
+          "center_dist": 456485,
+          "area_ratio": 1.092,
+          "delta": {
+            "dx": 657502,
+            "dy": -540935,
+            "dcx": -1339563,
+            "dcy": 169230
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r2_样式提取",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1004058,
+          "best_center_dist": 959206,
+          "best_area_ratio": 1.224,
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r2_结构抽取",
+          "matched": true,
+          "score": 198631,
+          "center_dist": 170552,
+          "area_ratio": 1.14,
+          "delta": {
+            "dx": -124657,
+            "dy": 8077,
+            "dcx": -61364,
+            "dcy": 124670
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 9,
+            "cv_native_family": "ROUNDED_RECTANGLE_or_BLOCK_ARROW"
+          }
+        },
+        {
+          "name": "r2_规则沉淀",
+          "matched": true,
+          "score": 362389,
+          "center_dist": 320319,
+          "area_ratio": 1.21,
+          "delta": {
+            "dx": -244070,
+            "dy": 181154,
+            "dcx": -77096,
+            "dcy": -60770
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D1B2FC"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r2_内容编排",
+          "matched": true,
+          "score": 452026,
+          "center_dist": 421946,
+          "area_ratio": 1.15,
+          "delta": {
+            "dx": 447223,
+            "dy": 1896,
+            "dcx": -61364,
+            "dcy": 130851
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 8,
+            "cv_native_family": "ROUNDED_RECTANGLE_or_BLOCK_ARROW"
+          }
+        },
+        {
+          "name": "r2_版式映射",
+          "matched": true,
+          "score": 375708,
+          "center_dist": 330856,
+          "area_ratio": 1.224,
+          "delta": {
+            "dx": 338298,
+            "dy": 181154,
+            "dcx": -87583,
+            "dcy": -60770
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r2_图形装配",
+          "matched": true,
+          "score": 271965,
+          "center_dist": 227113,
+          "area_ratio": 1.224,
+          "delta": {
+            "dx": 213641,
+            "dy": 181154,
+            "dcx": -87583,
+            "dcy": -60770
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r2_质量门禁",
+          "matched": true,
+          "score": 179170,
+          "center_dist": 145089,
+          "area_ratio": 1.17,
+          "delta": {
+            "dx": -100896,
+            "dy": -10467,
+            "dcx": -61364,
+            "dcy": 143214
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 12,
+            "cv_native_family": "CURVED_ARROW_or_ROUND_POLYGON"
+          }
+        },
+        {
+          "name": "r2_XML精修",
+          "matched": true,
+          "score": 339896,
+          "center_dist": 295043,
+          "area_ratio": 1.224,
+          "delta": {
+            "dx": -209821,
+            "dy": 181154,
+            "dcx": -87583,
+            "dcy": -60770
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r2_局部重生成",
+          "matched": true,
+          "score": 523371,
+          "center_dist": 454033,
+          "area_ratio": 1.347,
+          "delta": {
+            "dx": -334478,
+            "dy": 181154,
+            "dcx": -187583,
+            "dcy": -60770
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r3_g1_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 868380,
+          "best_center_dist": 773423,
+          "best_area_ratio": 1.475,
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r3_g2_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 795577,
+          "best_center_dist": 468078,
+          "best_area_ratio": 2.637,
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r3_Knowledge_Base",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1760725,
+          "best_center_dist": 1458094,
+          "best_area_ratio": 2.513,
+          "cv_evidence": {
+            "approx_vertices": 5,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r3_Skill_Library",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1630686,
+          "best_center_dist": 1517664,
+          "best_area_ratio": 1.565,
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r3_Master_Library",
+          "matched": true,
+          "score": 643695,
+          "center_dist": 634873,
+          "area_ratio": 1.044,
+          "delta": {
+            "dx": 684298,
+            "dy": 19423,
+            "dcx": -99911,
+            "dcy": 13049
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "F1E5F0"
+          },
+          "cv_evidence": {
+            "approx_vertices": 5,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r3_Loader_Registry",
+          "matched": true,
+          "score": 191240,
+          "center_dist": 189049,
+          "area_ratio": 1.011,
+          "delta": {
+            "dx": 223652,
+            "dy": 13242,
+            "dcx": -73692,
+            "dcy": 31592
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r3_BuildContext",
+          "matched": true,
+          "score": 41193,
+          "center_dist": 39003,
+          "area_ratio": 1.011,
+          "delta": {
+            "dx": 62885,
+            "dy": 13242,
+            "dcx": -73692,
+            "dcy": 31592
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 4,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r3_QA_Evidence",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1791830,
+          "best_center_dist": 1342599,
+          "best_area_ratio": 3.246,
+          "cv_evidence": {
+            "approx_vertices": 5,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r4_sub_hdr",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "r4_Config_YAML",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 2311139,
+          "best_center_dist": 1988971,
+          "best_area_ratio": 2.611,
+          "cv_evidence": {
+            "approx_vertices": 6,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r4_Master_PPTX",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1776567,
+          "best_center_dist": 1701026,
+          "best_area_ratio": 1.378,
+          "cv_evidence": {
+            "approx_vertices": 6,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r4_Spec_Loader_Spec",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "cv_evidence": {
+            "approx_vertices": 0,
+            "cv_native_family": null
+          }
+        },
+        {
+          "name": "r5_sub_hdr",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "r5_PPTX产物",
+          "matched": true,
+          "score": 581179,
+          "center_dist": 568852,
+          "area_ratio": 1.062,
+          "delta": {
+            "dx": 566328,
+            "dy": 234864,
+            "dcx": -90438,
+            "dcy": -13490
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "cv_evidence": {
+            "approx_vertices": 6,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "r5_验证报告",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "cv_evidence": {
+            "approx_vertices": 0,
+            "cv_native_family": null
+          }
+        },
+        {
+          "name": "r5_回归矩阵",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "cv_evidence": {
+            "approx_vertices": 0,
+            "cv_native_family": null
+          }
+        },
+        {
+          "name": "arrow_达成",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1867847,
+          "best_center_dist": 1848697,
+          "best_area_ratio": 1.096,
+          "cv_evidence": {
+            "approx_vertices": 10,
+            "cv_native_family": "ROUNDED_RECTANGLE_or_BLOCK_ARROW"
+          }
+        },
+        {
+          "name": "arrow_支撑",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "cv_evidence": {
+            "approx_vertices": 0,
+            "cv_native_family": null
+          }
+        },
+        {
+          "name": "arrow_驱动",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 487584,
+          "best_center_dist": 463929,
+          "best_area_ratio": 1.118,
+          "cv_evidence": {
+            "approx_vertices": 6,
+            "cv_native_family": "RECTANGLE"
+          }
+        },
+        {
+          "name": "arrow_输出",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "cv_evidence": {
+            "approx_vertices": 0,
+            "cv_native_family": null
+          }
+        }
+      ]
+    }
+  ]
+}

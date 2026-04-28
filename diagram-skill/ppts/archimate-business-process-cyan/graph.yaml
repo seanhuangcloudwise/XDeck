@@ -1,0 +1,315 @@
+diagram_type: business-process
+title: Enterprise Order Fulfillment
+subtitle: Multi-domain business process on light-cyan template
+strict: true
+nodes:
+  - id: actor_sales
+    type: business_actor
+    label: Sales Team
+    domain: Sales
+  - id: actor_customer_service
+    type: business_actor
+    label: Customer Service
+    domain: Sales
+  - id: actor_finance
+    type: business_actor
+    label: Finance Team
+    domain: Finance
+  - id: actor_warehouse
+    type: business_actor
+    label: Warehouse Team
+    domain: Delivery
+  - id: actor_support
+    type: business_actor
+    label: Support Team
+    domain: Support
+  - id: role_ops
+    type: business_role
+    label: Operations Role
+    domain: Sales
+  - id: role_accounting
+    type: business_role
+    label: Accounting Role
+    domain: Finance
+  - id: role_fulfillment
+    type: business_role
+    label: Fulfillment Role
+    domain: Delivery
+  - id: role_support
+    type: business_role
+    label: Support Role
+    domain: Support
+  - id: process_capture
+    type: business_process
+    label: Capture Order
+    domain: Sales
+  - id: process_validate
+    type: business_process
+    label: Validate Order
+    domain: Sales
+  - id: process_quote
+    type: business_process
+    label: Prepare Quote
+    domain: Sales
+  - id: process_invoice
+    type: business_process
+    label: Issue Invoice
+    domain: Finance
+  - id: process_payment
+    type: business_process
+    label: Reconcile Payment
+    domain: Finance
+  - id: process_allocate
+    type: business_process
+    label: Allocate Inventory
+    domain: Delivery
+  - id: process_pack
+    type: business_process
+    label: Pack Shipment
+    domain: Delivery
+  - id: process_ship
+    type: business_process
+    label: Ship Order
+    domain: Delivery
+  - id: process_case
+    type: business_process
+    label: Open Support Case
+    domain: Support
+  - id: process_resolution
+    type: business_process
+    label: Resolve Issue
+    domain: Support
+  - id: event_confirmed
+    type: business_event
+    label: Order Confirmed
+    domain: Sales
+  - id: event_paid
+    type: business_event
+    label: Payment Confirmed
+    domain: Finance
+  - id: event_packed
+    type: business_event
+    label: Shipment Packed
+    domain: Delivery
+  - id: event_delivered
+    type: business_event
+    label: Order Delivered
+    domain: Delivery
+  - id: event_ticket_closed
+    type: business_event
+    label: Case Closed
+    domain: Support
+  - id: service_fulfillment
+    type: business_service
+    label: Fulfillment Service
+    domain: Delivery
+  - id: service_billing
+    type: business_service
+    label: Billing Service
+    domain: Finance
+  - id: service_support
+    type: business_service
+    label: Support Service
+    domain: Support
+  - id: app_order
+    type: application_component
+    label: Order Management App
+    domain: Sales
+  - id: app_billing
+    type: application_component
+    label: Billing System
+    domain: Finance
+  - id: app_data
+    type: application_data_object
+    label: Order Record
+    domain: Sales
+  - id: tech_node
+    type: technology_node
+    label: Core Runtime Node
+    domain: Platform
+  - id: goal_speed
+    type: goal
+    label: Faster Fulfillment
+    domain: Strategy
+edges:
+  - id: e1
+    type: assignment
+    source: actor_sales
+    target: role_ops
+  - id: e2
+    type: assignment
+    source: actor_customer_service
+    target: role_ops
+  - id: e3
+    type: assignment
+    source: actor_finance
+    target: role_accounting
+  - id: e4
+    type: assignment
+    source: actor_warehouse
+    target: role_fulfillment
+  - id: e5
+    type: assignment
+    source: actor_support
+    target: role_support
+  - id: e6
+    type: assignment
+    source: role_ops
+    target: process_capture
+  - id: e7
+    type: assignment
+    source: role_ops
+    target: process_validate
+  - id: e8
+    type: assignment
+    source: role_ops
+    target: process_quote
+  - id: e9
+    type: assignment
+    source: role_accounting
+    target: process_invoice
+  - id: e10
+    type: assignment
+    source: role_accounting
+    target: process_payment
+  - id: e11
+    type: assignment
+    source: role_fulfillment
+    target: process_allocate
+  - id: e12
+    type: assignment
+    source: role_fulfillment
+    target: process_pack
+  - id: e13
+    type: assignment
+    source: role_fulfillment
+    target: process_ship
+  - id: e14
+    type: assignment
+    source: role_support
+    target: process_case
+  - id: e15
+    type: assignment
+    source: role_support
+    target: process_resolution
+  - id: e16
+    type: triggering
+    source: process_capture
+    target: process_validate
+  - id: e17
+    type: triggering
+    source: process_validate
+    target: process_quote
+  - id: e18
+    type: triggering
+    source: process_quote
+    target: event_confirmed
+  - id: e19
+    type: triggering
+    source: event_confirmed
+    target: process_invoice
+  - id: e20
+    type: triggering
+    source: process_invoice
+    target: process_payment
+  - id: e21
+    type: triggering
+    source: process_payment
+    target: event_paid
+  - id: e22
+    type: triggering
+    source: event_paid
+    target: process_allocate
+  - id: e23
+    type: triggering
+    source: process_allocate
+    target: process_pack
+  - id: e24
+    type: triggering
+    source: process_pack
+    target: event_packed
+  - id: e25
+    type: triggering
+    source: event_packed
+    target: process_ship
+  - id: e26
+    type: triggering
+    source: process_ship
+    target: event_delivered
+  - id: e27
+    type: triggering
+    source: event_delivered
+    target: process_case
+  - id: e28
+    type: triggering
+    source: process_case
+    target: process_resolution
+  - id: e29
+    type: triggering
+    source: process_resolution
+    target: event_ticket_closed
+  - id: e30
+    type: serving
+    source: process_capture
+    target: service_billing
+  - id: e31
+    type: serving
+    source: process_validate
+    target: service_billing
+  - id: e32
+    type: serving
+    source: process_allocate
+    target: service_fulfillment
+  - id: e33
+    type: serving
+    source: process_pack
+    target: service_fulfillment
+  - id: e34
+    type: serving
+    source: process_resolution
+    target: service_support
+  - id: e35
+    type: realization
+    source: app_order
+    target: service_fulfillment
+    label: realizes
+  - id: e36
+    type: realization
+    source: app_billing
+    target: service_billing
+    label: realizes
+  - id: e37
+    type: serving
+    source: tech_node
+    target: app_order
+    label: hosts
+  - id: e38
+    type: access
+    source: process_capture
+    target: app_data
+    access_type: rw
+  - id: e39
+    type: access
+    source: process_validate
+    target: app_data
+    access_type: r
+  - id: e40
+    type: flow
+    source: app_order
+    target: app_billing
+    label: order payload
+  - id: e41
+    type: influence
+    source: goal_speed
+    target: process_pack
+    influence_sign: +
+  - id: e42
+    type: aggregation
+    source: app_order
+    target: app_data
+    label: aggregates
+  - id: e43
+    type: composition
+    source: app_billing
+    target: app_data
+    label: composes

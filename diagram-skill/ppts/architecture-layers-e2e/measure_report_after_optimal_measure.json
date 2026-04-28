@@ -1,0 +1,488 @@
+{
+  "total_shapes": 50,
+  "measurable": 39,
+  "matched": 7,
+  "skipped": 11,
+  "unmatched": 32,
+  "slides": [
+    {
+      "slide_index": 0,
+      "global_normalization": {
+        "enabled": true,
+        "sx": 1.0492,
+        "sy": 1.3232
+      },
+      "matches": [
+        {
+          "name": "sidebar_left",
+          "matched": true,
+          "score": 88548,
+          "center_dist": 49443,
+          "area_ratio": 1.196,
+          "delta": {
+            "dx": 0,
+            "dy": 0,
+            "dcx": 94335,
+            "dcy": -29657
+          },
+          "fill_change": {
+            "old": "2D2339",
+            "new": "1B2A3D"
+          },
+          "native_model_observation": "RECTANGLE"
+        },
+        {
+          "name": "sidebar_right",
+          "matched": true,
+          "score": 88549,
+          "center_dist": 49444,
+          "area_ratio": 1.196,
+          "delta": {
+            "dx": -94336,
+            "dy": 0,
+            "dcx": 94335,
+            "dcy": -29657
+          },
+          "fill_change": {
+            "old": "2D2339",
+            "new": "1B2A3D"
+          },
+          "native_model_observation": "RECTANGLE"
+        },
+        {
+          "name": "band_1",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "band_2",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "band_3",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "band_4",
+          "matched": true,
+          "score": 483969,
+          "center_dist": 438024,
+          "area_ratio": 1.23,
+          "delta": {
+            "dx": 211905,
+            "dy": 301527,
+            "dcx": -429691,
+            "dcy": 272975
+          },
+          "fill_change": {
+            "old": "E8D5F0",
+            "new": "E5D2FE"
+          },
+          "native_model_observation": "RECTANGLE"
+        },
+        {
+          "name": "band_5",
+          "matched": true,
+          "score": 829284,
+          "center_dist": 761862,
+          "area_ratio": 1.337,
+          "delta": {
+            "dx": 118391,
+            "dy": 585713,
+            "dcx": -242662,
+            "dcy": 352286
+          },
+          "fill_change": {
+            "old": "FFFFFF",
+            "new": "E5D2FE"
+          },
+          "native_model_observation": "RECTANGLE"
+        },
+        {
+          "name": "lbl_1",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "lbl_2",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "lbl_3",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "lbl_4",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "lbl_5",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "r1_g1_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r1_g2_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r1_需求输入",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r1_提纲确认",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r1_品牌一致",
+          "matched": true,
+          "score": 335471,
+          "center_dist": 225866,
+          "area_ratio": 1.548,
+          "delta": {
+            "dx": 101681,
+            "dy": -329820,
+            "dcx": 63089,
+            "dcy": 294858
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "native_model_observation": null
+        },
+        {
+          "name": "r1_可交付PPT",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r2_learn_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r2_generate_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r2_qa_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r2_样式提取",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 454324,
+          "best_center_dist": 347648,
+          "best_area_ratio": 1.533,
+          "native_model_observation": null
+        },
+        {
+          "name": "r2_结构抽取",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r2_规则沉淀",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r2_内容编排",
+          "matched": true,
+          "score": 304434,
+          "center_dist": 195067,
+          "area_ratio": 1.547,
+          "delta": {
+            "dx": 156918,
+            "dy": -203735,
+            "dcx": 52250,
+            "dcy": 272616
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "native_model_observation": null
+        },
+        {
+          "name": "r2_版式映射",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r2_图形装配",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r2_质量门禁",
+          "matched": true,
+          "score": 189715,
+          "center_dist": 74967,
+          "area_ratio": 1.574,
+          "delta": {
+            "dx": -21798,
+            "dy": -218564,
+            "dcx": 52250,
+            "dcy": 287444
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          },
+          "native_model_observation": "ROUNDED_RECTANGLE"
+        },
+        {
+          "name": "r2_XML精修",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r2_局部重生成",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r3_g1_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r3_g2_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r3_Knowledge_Base",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r3_Skill_Library",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r3_Master_Library",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r3_Loader_Registry",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r3_BuildContext",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r3_QA_Evidence",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r4_sub_hdr",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "r4_Config_YAML",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r4_Master_PPTX",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r4_Spec_Loader_Spec",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r5_sub_hdr",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "r5_PPTX产物",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r5_验证报告",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "r5_回归矩阵",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": null,
+          "best_center_dist": null,
+          "best_area_ratio": null,
+          "native_model_observation": null
+        },
+        {
+          "name": "arrow_达成",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "arrow_支撑",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "arrow_驱动",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        },
+        {
+          "name": "arrow_输出",
+          "matched": false,
+          "reason": "not measurable by current native-model CV support"
+        }
+      ]
+    }
+  ]
+}

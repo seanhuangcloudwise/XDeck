@@ -1,0 +1,474 @@
+{
+  "total_shapes": 50,
+  "measurable": 43,
+  "matched": 9,
+  "skipped": 7,
+  "unmatched": 34,
+  "slides": [
+    {
+      "slide_index": 0,
+      "matches": [
+        {
+          "name": "sidebar_left",
+          "matched": true,
+          "score": 411182,
+          "center_dist": 378928,
+          "area_ratio": 1.161,
+          "delta": {
+            "dx": 336176,
+            "dy": 930087,
+            "dcx": 67882,
+            "dcy": -1697692
+          },
+          "fill_change": {
+            "old": "2D2339",
+            "new": "1B2A3D"
+          }
+        },
+        {
+          "name": "sidebar_right",
+          "matched": true,
+          "score": 313508,
+          "center_dist": 281254,
+          "area_ratio": 1.161,
+          "delta": {
+            "dx": -303206,
+            "dy": 930087,
+            "dcx": 67882,
+            "dcy": -1697692
+          },
+          "fill_change": {
+            "old": "2D2339",
+            "new": "1B2A3D"
+          }
+        },
+        {
+          "name": "band_1",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 2794547,
+          "best_center_dist": 2308310,
+          "best_area_ratio": 3.431
+        },
+        {
+          "name": "band_2",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1759093,
+          "best_center_dist": 1480367,
+          "best_area_ratio": 2.394
+        },
+        {
+          "name": "band_3",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 554078,
+          "best_center_dist": 210070,
+          "best_area_ratio": 2.72
+        },
+        {
+          "name": "band_4",
+          "matched": true,
+          "score": 225160,
+          "center_dist": 199366,
+          "area_ratio": 1.129,
+          "delta": {
+            "dx": 516117,
+            "dy": 210146,
+            "dcx": -936986,
+            "dcy": -33103
+          },
+          "fill_change": {
+            "old": "E8D5F0",
+            "new": "E5D2FE"
+          }
+        },
+        {
+          "name": "band_5",
+          "matched": true,
+          "score": 190903,
+          "center_dist": 183244,
+          "area_ratio": 1.038,
+          "delta": {
+            "dx": 423705,
+            "dy": 161087,
+            "dcx": -752162,
+            "dcy": 31720
+          },
+          "fill_change": {
+            "old": "FFFFFF",
+            "new": "E5D2FE"
+          }
+        },
+        {
+          "name": "lbl_1",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_2",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_3",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_4",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_5",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "r1_g1_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1250388,
+          "best_center_dist": 1241936,
+          "best_area_ratio": 1.042
+        },
+        {
+          "name": "r1_g2_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1311765,
+          "best_center_dist": 1109727,
+          "best_area_ratio": 2.01
+        },
+        {
+          "name": "r1_需求输入",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 911014,
+          "best_center_dist": 857365,
+          "best_area_ratio": 1.268
+        },
+        {
+          "name": "r1_提纲确认",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 996380,
+          "best_center_dist": 972163,
+          "best_area_ratio": 1.121
+        },
+        {
+          "name": "r1_品牌一致",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 625374,
+          "best_center_dist": 602367,
+          "best_area_ratio": 1.115
+        },
+        {
+          "name": "r1_可交付PPT",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 797589,
+          "best_center_dist": 741340,
+          "best_area_ratio": 1.281
+        },
+        {
+          "name": "r2_learn_hdr",
+          "matched": true,
+          "score": 137796,
+          "center_dist": 118734,
+          "area_ratio": 1.095,
+          "delta": {
+            "dx": 648823,
+            "dy": -119339,
+            "dcx": -1091589,
+            "dcy": 120647
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "C1A6EB"
+          }
+        },
+        {
+          "name": "r2_generate_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1121968,
+          "best_center_dist": 1102905,
+          "best_area_ratio": 1.095
+        },
+        {
+          "name": "r2_qa_hdr",
+          "matched": true,
+          "score": 182654,
+          "center_dist": 157148,
+          "area_ratio": 1.128,
+          "delta": {
+            "dx": 741441,
+            "dy": -119339,
+            "dcx": -1191589,
+            "dcy": 120647
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "C0A5EB"
+          }
+        },
+        {
+          "name": "r2_样式提取",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 718420,
+          "best_center_dist": 697522,
+          "best_area_ratio": 1.104
+        },
+        {
+          "name": "r2_结构抽取",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 646108,
+          "best_center_dist": 625210,
+          "best_area_ratio": 1.104
+        },
+        {
+          "name": "r2_规则沉淀",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 696942,
+          "best_center_dist": 647003,
+          "best_area_ratio": 1.25
+        },
+        {
+          "name": "r2_内容编排",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 478429,
+          "best_center_dist": 455594,
+          "best_area_ratio": 1.114
+        },
+        {
+          "name": "r2_版式映射",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 543858,
+          "best_center_dist": 491046,
+          "best_area_ratio": 1.264
+        },
+        {
+          "name": "r2_图形装配",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 520887,
+          "best_center_dist": 468075,
+          "best_area_ratio": 1.264
+        },
+        {
+          "name": "r2_质量门禁",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 390604,
+          "best_center_dist": 363893,
+          "best_area_ratio": 1.134
+        },
+        {
+          "name": "r2_XML精修",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 508177,
+          "best_center_dist": 455365,
+          "best_area_ratio": 1.264
+        },
+        {
+          "name": "r2_局部重生成",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 572887,
+          "best_center_dist": 494793,
+          "best_area_ratio": 1.39
+        },
+        {
+          "name": "r3_g1_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 686525,
+          "best_center_dist": 600855,
+          "best_area_ratio": 1.428
+        },
+        {
+          "name": "r3_g2_hdr",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 919287,
+          "best_center_dist": 544349,
+          "best_area_ratio": 2.875
+        },
+        {
+          "name": "r3_Knowledge_Base",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1019461,
+          "best_center_dist": 985307,
+          "best_area_ratio": 1.171
+        },
+        {
+          "name": "r3_Skill_Library",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1011886,
+          "best_center_dist": 888689,
+          "best_area_ratio": 1.616
+        },
+        {
+          "name": "r3_Master_Library",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 559599,
+          "best_center_dist": 543989,
+          "best_area_ratio": 1.078
+        },
+        {
+          "name": "r3_Loader_Registry",
+          "matched": true,
+          "score": 270981,
+          "center_dist": 266716,
+          "area_ratio": 1.021,
+          "delta": {
+            "dx": 154588,
+            "dy": 217367,
+            "dcx": 24000,
+            "dcy": -18148
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r3_BuildContext",
+          "matched": true,
+          "score": 238810,
+          "center_dist": 234546,
+          "area_ratio": 1.021,
+          "delta": {
+            "dx": 95823,
+            "dy": 217367,
+            "dcx": 24000,
+            "dcy": -18148
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r3_QA_Evidence",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1033123,
+          "best_center_dist": 906211,
+          "best_area_ratio": 1.635
+        },
+        {
+          "name": "r4_sub_hdr",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "r4_Config_YAML",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1311392,
+          "best_center_dist": 1282199,
+          "best_area_ratio": 1.146
+        },
+        {
+          "name": "r4_Master_PPTX",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1259748,
+          "best_center_dist": 1036577,
+          "best_area_ratio": 2.116
+        },
+        {
+          "name": "r4_Spec_Loader_Spec",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1731240,
+          "best_center_dist": 1348157,
+          "best_area_ratio": 2.915
+        },
+        {
+          "name": "r5_sub_hdr",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "r5_PPTX产物",
+          "matched": true,
+          "score": 303061,
+          "center_dist": 283832,
+          "area_ratio": 1.096,
+          "delta": {
+            "dx": 154985,
+            "dy": 210529,
+            "dcx": 122544,
+            "dcy": -53398
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r5_验证报告",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1838463,
+          "best_center_dist": 857399,
+          "best_area_ratio": 5.905
+        },
+        {
+          "name": "r5_回归矩阵",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1958450,
+          "best_center_dist": 840512,
+          "best_area_ratio": 6.59
+        },
+        {
+          "name": "arrow_达成",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1869458,
+          "best_center_dist": 1857206,
+          "best_area_ratio": 1.061
+        },
+        {
+          "name": "arrow_支撑",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 1181333,
+          "best_center_dist": 1104819,
+          "best_area_ratio": 1.383
+        },
+        {
+          "name": "arrow_驱动",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 450477,
+          "best_center_dist": 419553,
+          "best_area_ratio": 1.155
+        },
+        {
+          "name": "arrow_输出",
+          "matched": false,
+          "reason": "no confident CV rect found",
+          "best_score": 990606,
+          "best_center_dist": 959682,
+          "best_area_ratio": 1.155
+        }
+      ]
+    }
+  ]
+}

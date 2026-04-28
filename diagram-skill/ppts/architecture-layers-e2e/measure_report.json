@@ -1,0 +1,661 @@
+{
+  "total_shapes": 50,
+  "measurable": 43,
+  "matched": 40,
+  "skipped": 7,
+  "unmatched": 3,
+  "slides": [
+    {
+      "slide_index": 0,
+      "matches": [
+        {
+          "name": "sidebar_left",
+          "matched": true,
+          "score": 411182,
+          "delta": {
+            "dx": 336176,
+            "dy": 930087,
+            "dcx": 67882,
+            "dcy": -1697692
+          },
+          "fill_change": {
+            "old": "2D2339",
+            "new": "1B2A3D"
+          }
+        },
+        {
+          "name": "sidebar_right",
+          "matched": true,
+          "score": 313508,
+          "delta": {
+            "dx": -303206,
+            "dy": 930087,
+            "dcx": 67882,
+            "dcy": -1697692
+          },
+          "fill_change": {
+            "old": "2D2339",
+            "new": "1B2A3D"
+          }
+        },
+        {
+          "name": "band_1",
+          "matched": false,
+          "reason": "no close CV rect found",
+          "best_score": 2794547
+        },
+        {
+          "name": "band_2",
+          "matched": true,
+          "score": 1759093,
+          "delta": {
+            "dx": 493705,
+            "dy": 479749,
+            "dcx": -892162,
+            "dcy": 1999705
+          },
+          "fill_change": {
+            "old": "E8D5F0",
+            "new": "DDBEDA"
+          }
+        },
+        {
+          "name": "band_3",
+          "matched": true,
+          "score": 1387887,
+          "delta": {
+            "dx": 516117,
+            "dy": 1410146,
+            "dcx": -936986,
+            "dcy": -153103
+          },
+          "fill_change": {
+            "old": "E8D5F0",
+            "new": "E5D2FE"
+          }
+        },
+        {
+          "name": "band_4",
+          "matched": true,
+          "score": 1262512,
+          "delta": {
+            "dx": 493705,
+            "dy": 1241087,
+            "dcx": -892162,
+            "dcy": 11720
+          },
+          "fill_change": {
+            "old": "E8D5F0",
+            "new": "E5D2FE"
+          }
+        },
+        {
+          "name": "band_5",
+          "matched": false,
+          "reason": "no close CV rect found",
+          "best_score": 3301712
+        },
+        {
+          "name": "lbl_1",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_2",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_3",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_4",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "lbl_5",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "r1_g1_hdr",
+          "matched": true,
+          "score": 1250388,
+          "delta": {
+            "dx": 632014,
+            "dy": 981367,
+            "dcx": -2263574,
+            "dcy": 311147
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r1_g2_hdr",
+          "matched": true,
+          "score": 1311765,
+          "delta": {
+            "dx": 309764,
+            "dy": 880514,
+            "dcx": -703883,
+            "dcy": 456823
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "E5D2FE"
+          }
+        },
+        {
+          "name": "r1_需求输入",
+          "matched": true,
+          "score": 943520,
+          "delta": {
+            "dx": 518823,
+            "dy": 730661,
+            "dcx": 208411,
+            "dcy": -109353
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "C1A6EB"
+          }
+        },
+        {
+          "name": "r1_提纲确认",
+          "matched": true,
+          "score": 996380,
+          "delta": {
+            "dx": 594470,
+            "dy": 730661,
+            "dcx": 208411,
+            "dcy": -109353
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "55557A"
+          }
+        },
+        {
+          "name": "r1_品牌一致",
+          "matched": true,
+          "score": 625374,
+          "delta": {
+            "dx": 137779,
+            "dy": 551367,
+            "dcx": -52368,
+            "dcy": 81147
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r1_可交付PPT",
+          "matched": true,
+          "score": 797589,
+          "delta": {
+            "dx": -258559,
+            "dy": 730661,
+            "dcx": -91589,
+            "dcy": -109353
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "C0A5EB"
+          }
+        },
+        {
+          "name": "r2_learn_hdr",
+          "matched": true,
+          "score": 1229493,
+          "delta": {
+            "dx": 592794,
+            "dy": 653867,
+            "dcx": -239942,
+            "dcy": 456823
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r2_generate_hdr",
+          "matched": true,
+          "score": 1325723,
+          "delta": {
+            "dx": 1371882,
+            "dy": 934014,
+            "dcx": -2425089,
+            "dcy": 120647
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "AE97D6"
+          }
+        },
+        {
+          "name": "r2_qa_hdr",
+          "matched": true,
+          "score": 1126568,
+          "delta": {
+            "dx": -54177,
+            "dy": 653867,
+            "dcx": -339942,
+            "dcy": 456823
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r2_样式提取",
+          "matched": true,
+          "score": 718420,
+          "delta": {
+            "dx": 592014,
+            "dy": 337132,
+            "dcx": 2926,
+            "dcy": 58735
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r2_结构抽取",
+          "matched": true,
+          "score": 721208,
+          "delta": {
+            "dx": -491177,
+            "dy": 494014,
+            "dcx": -25089,
+            "dcy": -109353
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r2_规则沉淀",
+          "matched": true,
+          "score": 696942,
+          "delta": {
+            "dx": 481911,
+            "dy": 494014,
+            "dcx": -13883,
+            "dcy": -109353
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r2_内容编排",
+          "matched": true,
+          "score": 478429,
+          "delta": {
+            "dx": 272926,
+            "dy": 331529,
+            "dcx": 2926,
+            "dcy": 64338
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r2_版式映射",
+          "matched": true,
+          "score": 985568,
+          "delta": {
+            "dx": -810265,
+            "dy": 494014,
+            "dcx": -25089,
+            "dcy": -109353
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "A28FCB"
+          }
+        },
+        {
+          "name": "r2_图形装配",
+          "matched": true,
+          "score": 520887,
+          "delta": {
+            "dx": 174029,
+            "dy": 494014,
+            "dcx": -25089,
+            "dcy": -109353
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "BCA2E6"
+          }
+        },
+        {
+          "name": "r2_质量门禁",
+          "matched": true,
+          "score": 390604,
+          "delta": {
+            "dx": -66162,
+            "dy": 320323,
+            "dcx": 2926,
+            "dcy": 75544
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r2_XML精修",
+          "matched": true,
+          "score": 508177,
+          "delta": {
+            "dx": -107206,
+            "dy": 494014,
+            "dcx": -25089,
+            "dcy": -109353
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r2_局部重生成",
+          "matched": true,
+          "score": 572887,
+          "delta": {
+            "dx": -165059,
+            "dy": 494014,
+            "dcx": -125089,
+            "dcy": -109353
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "9282BA"
+          }
+        },
+        {
+          "name": "r3_g1_hdr",
+          "matched": true,
+          "score": 950631,
+          "delta": {
+            "dx": 598397,
+            "dy": 374029,
+            "dcx": -320692,
+            "dcy": 428808
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r3_g2_hdr",
+          "matched": true,
+          "score": 928573,
+          "delta": {
+            "dx": 2455,
+            "dy": 301190,
+            "dcx": -301324,
+            "dcy": 596897
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r3_Knowledge_Base",
+          "matched": true,
+          "score": 1382638,
+          "delta": {
+            "dx": 194205,
+            "dy": -73986,
+            "dcx": -1337515,
+            "dcy": 340441
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "AAA9BF"
+          }
+        },
+        {
+          "name": "r3_Skill_Library",
+          "matched": true,
+          "score": 1011886,
+          "delta": {
+            "dx": -236,
+            "dy": -835986,
+            "dcx": -513883,
+            "dcy": -29353
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "9987C1"
+          }
+        },
+        {
+          "name": "r3_Master_Library",
+          "matched": true,
+          "score": 559599,
+          "delta": {
+            "dx": 505691,
+            "dy": 222970,
+            "dcx": -4015,
+            "dcy": -34956
+          },
+          "fill_change": null
+        },
+        {
+          "name": "r3_Loader_Registry",
+          "matched": true,
+          "score": 270981,
+          "delta": {
+            "dx": 154588,
+            "dy": 217367,
+            "dcx": 24000,
+            "dcy": -18148
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r3_BuildContext",
+          "matched": true,
+          "score": 238810,
+          "delta": {
+            "dx": 95823,
+            "dy": 217367,
+            "dcx": 24000,
+            "dcy": -18148
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r3_QA_Evidence",
+          "matched": true,
+          "score": 1881240,
+          "delta": {
+            "dx": 328411,
+            "dy": 1556470,
+            "dcx": -289765,
+            "dcy": -315103
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r4_sub_hdr",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "r4_Config_YAML",
+          "matched": true,
+          "score": 1311392,
+          "delta": {
+            "dx": 154985,
+            "dy": 1300529,
+            "dcx": 122544,
+            "dcy": -73398
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r4_Master_PPTX",
+          "matched": true,
+          "score": 1646377,
+          "delta": {
+            "dx": 2037779,
+            "dy": -1086324,
+            "dcx": -1647986,
+            "dcy": 206750
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r4_Spec_Loader_Spec",
+          "matched": false,
+          "reason": "no close CV rect found",
+          "best_score": 2743561
+        },
+        {
+          "name": "r5_sub_hdr",
+          "matched": false,
+          "reason": "not measurable"
+        },
+        {
+          "name": "r5_PPTX产物",
+          "matched": true,
+          "score": 1405370,
+          "delta": {
+            "dx": 177397,
+            "dy": 401029,
+            "dcx": -1519118,
+            "dcy": -266309
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r5_验证报告",
+          "matched": true,
+          "score": 1838463,
+          "delta": {
+            "dx": 99161,
+            "dy": 401029,
+            "dcx": -1827280,
+            "dcy": -266309
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "r5_回归矩阵",
+          "matched": true,
+          "score": 1958450,
+          "delta": {
+            "dx": 1904720,
+            "dy": 401029,
+            "dcx": -2216074,
+            "dcy": -266309
+          },
+          "fill_change": {
+            "old": "C9A5D8",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "arrow_达成",
+          "matched": true,
+          "score": 1869458,
+          "delta": {
+            "dx": 1734250,
+            "dy": 256337,
+            "dcx": 221500,
+            "dcy": -87515
+          },
+          "fill_change": {
+            "old": "D4A8C4",
+            "new": "D2B3FD"
+          }
+        },
+        {
+          "name": "arrow_支撑",
+          "matched": true,
+          "score": 1181333,
+          "delta": {
+            "dx": -585368,
+            "dy": 1029852,
+            "dcx": 120647,
+            "dcy": -115530
+          },
+          "fill_change": {
+            "old": "D4A8C4",
+            "new": "DFD5E1"
+          }
+        },
+        {
+          "name": "arrow_驱动",
+          "matched": true,
+          "score": 450477,
+          "delta": {
+            "dx": 451176,
+            "dy": 121205,
+            "dcx": -159500,
+            "dcy": 147808
+          },
+          "fill_change": {
+            "old": "D4A8C4",
+            "new": "DDBEDA"
+          }
+        },
+        {
+          "name": "arrow_输出",
+          "matched": true,
+          "score": 1969391,
+          "delta": {
+            "dx": 809764,
+            "dy": 991029,
+            "dcx": 1017117,
+            "dcy": -76309
+          },
+          "fill_change": {
+            "old": "D4A8C4",
+            "new": "D2B3FD"
+          }
+        }
+      ]
+    }
+  ]
+}

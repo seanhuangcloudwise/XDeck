@@ -1,0 +1,71 @@
+{
+  "default_profile": {
+    "name": "default-generic",
+    "enabled": true,
+    "auto_endpoint_refit": false,
+    "rewrite_to_visible_connectors": false,
+    "add_missing_connectors": false,
+    "max_auto_connectors": 10,
+    "style_overrides": {},
+    "endpoint_overrides": {}
+  },
+  "profiles": [
+    {
+      "name": "archimate-image-replication-mvp",
+      "enabled": true,
+      "auto_endpoint_refit": false,
+      "rewrite_to_visible_connectors": true,
+      "match": {
+        "image_names": [
+          "source.png"
+        ],
+        "image_globs": [
+          "archimate-*.png"
+        ],
+        "path_contains": [
+          "ppts/image-replication-mvp"
+        ]
+      },
+      "style_overrides": {
+        "c_faster_capture_dashed": {
+          "connector_kind": "curved",
+          "dash_style": "dash",
+          "line_color": "40556C"
+        },
+        "c_capture_orderrec": {
+          "connector_kind": "straight",
+          "dash_style": "dash",
+          "line_color": "40556C"
+        },
+        "c_ordmgmt_runtime_dashed": {
+          "connector_kind": "curved",
+          "dash_style": "dash",
+          "line_color": "00D0DA"
+        },
+        "c_sales_capture": {
+          "connector_kind": "curved",
+          "dash_style": "solid",
+          "line_color": "00D0DA"
+        },
+        "c_sales_ordmgmt": {
+          "connector_kind": "curved",
+          "dash_style": "solid",
+          "line_color": "00D0DA"
+        },
+        "c_ordmgmt_diamond__c_diamond_orderrec": {
+          "connector_kind": "curved",
+          "dash_style": "solid",
+          "line_color": "00D0DA"
+        }
+      },
+      "endpoint_overrides": {
+        "c_sales_ordmgmt": {
+          "source_name": "capture_order",
+          "target_name": "order_mgmt_app",
+          "source_anchor_idx": 3,
+          "target_anchor_idx": 1
+        }
+      }
+    }
+  ]
+}

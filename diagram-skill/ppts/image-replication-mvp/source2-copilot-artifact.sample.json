@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "document_id": "source2-sample",
+  "source_images": ["ppts/image-replication-mvp/source2.png"],
+  "slide_width": 12192000,
+  "slide_height": 6858000,
+  "background_color": "FFFFFF",
+  "pages": [
+    {
+      "page_id": "page_1",
+      "page_index": 0,
+      "objects": [
+        {
+          "id": "shape_left",
+          "kind": "shape",
+          "name": "Learn Layer",
+          "bbox_norm": {"x": 0.12, "y": 0.08, "w": 0.34, "h": 0.14},
+          "rotation": 0.0,
+          "semantic_role": "node",
+          "confidence": 0.92,
+          "preset": "RECTANGLE",
+          "fill": {"type": "solid", "color": "E5D2FE", "alpha": 1.0},
+          "line": {"color": "E5D2FE", "width_pt": 1.0, "dash_style": "solid"},
+          "text_frame": {"paragraphs": [{"align": "center", "runs": [{"text": "Learn Layer", "font_family": "Aptos", "font_size": 20.0, "bold": false, "italic": false, "underline": false, "color": "3D2B56"}]}]}
+        },
+        {
+          "id": "shape_right",
+          "kind": "shape",
+          "name": "Generate Layer",
+          "bbox_norm": {"x": 0.54, "y": 0.08, "w": 0.34, "h": 0.14},
+          "rotation": 0.0,
+          "semantic_role": "node",
+          "confidence": 0.93,
+          "preset": "RECTANGLE",
+          "fill": {"type": "solid", "color": "E5D2FE", "alpha": 1.0},
+          "line": {"color": "E5D2FE", "width_pt": 1.0, "dash_style": "solid"},
+          "text_frame": {"paragraphs": [{"align": "center", "runs": [{"text": "Generate Layer", "font_family": "Aptos", "font_size": 20.0, "bold": false, "italic": false, "underline": false, "color": "3D2B56"}]}]}
+        },
+        {
+          "id": "shape_bottom",
+          "kind": "shape",
+          "name": "QA / Edit Layer",
+          "bbox_norm": {"x": 0.10, "y": 0.68, "w": 0.80, "h": 0.18},
+          "rotation": 0.0,
+          "semantic_role": "container",
+          "confidence": 0.89,
+          "preset": "ROUNDED_RECTANGLE",
+          "fill": {"type": "solid", "color": "DDBEDA", "alpha": 1.0},
+          "line": {"color": "FFFFFF", "width_pt": 1.0, "dash_style": "solid"},
+          "text_frame": {"paragraphs": [{"align": "center", "runs": [{"text": "QA / Edit Layer", "font_family": "Aptos", "font_size": 22.0, "bold": false, "italic": false, "underline": false, "color": "2B2233"}]}]}
+        },
+        {
+          "id": "conn_1",
+          "kind": "connector",
+          "name": "flow",
+          "bbox_norm": {"x": 0.46, "y": 0.13, "w": 0.08, "h": 0.01},
+          "rotation": 0.0,
+          "semantic_role": "unknown",
+          "confidence": 0.81,
+          "connector_preset": "STRAIGHT",
+          "source_name": "shape_left",
+          "target_name": "shape_right",
+          "source_anchor_idx": 3,
+          "target_anchor_idx": 1,
+          "line": {"color": "6C5A8A", "width_pt": 1.5, "dash_style": "solid"},
+          "arrowhead_end": {"style": "none"}
+        }
+      ]
+    }
+  ]
+}
